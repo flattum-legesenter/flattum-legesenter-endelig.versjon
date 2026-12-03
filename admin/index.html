@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="nb">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Adminpanel – Flattum Legesenter</title>
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <!--
+    Content Security Policy: only this site's own scripts and styles run, and the
+    page may only talk to Supabase. (frame-ancestors can't be set from a meta tag;
+    app.js refuses to run inside a frame instead.)
+  -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data: https://*.supabase.co; connect-src https://*.supabase.co; form-action 'none'; base-uri 'none'; object-src 'none'; manifest-src 'self'">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon/favicon-32x32.png">
+  <link rel="stylesheet" href="admin.css">
+  <script type="module" src="js/app.js"></script>
+</head>
+<body>
+  <div id="app">
+    <main class="signin"><div class="signin__card"><p class="signin__brand">Flattum Legesenter</p><p class="muted">Laster adminpanelet…</p></div></main>
+  </div>
+  <noscript><p class="noscript">Adminpanelet krever JavaScript.</p></noscript>
+</body>
+</html>

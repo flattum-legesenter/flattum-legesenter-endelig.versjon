@@ -1,0 +1,12 @@
+{
+  "name": "flattum-legesenter",
+  "private": true,
+  "type": "module",
+  "description": "Flattum Legesenter – public website and admin panel (no runtime dependencies)",
+  "scripts": {
+    "test": "npm run test:db && npm run test:unit && npm run test:e2e",
+    "test:db": "bash tests/db/run.sh",
+    "test:unit": "node --test tests/unit/*.test.mjs",
+    "test:e2e": "node --test --test-concurrency=1 tests/e2e/*.e2e.mjs"
+  }
+}
