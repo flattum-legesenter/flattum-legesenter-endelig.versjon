@@ -1,0 +1,11 @@
+# Contains staff e-mail addresses – never commit (this repository is public).
+supabase/private/
+# Local Supabase CLI state and secrets
+supabase/.temp/
+supabase/.branches/
+.env
+.env.*
+# Test output
+tests/e2e/*.png
+node_modules/
+dist/
